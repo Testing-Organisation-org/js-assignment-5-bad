@@ -37,4 +37,4 @@ function createProduct(name, price, discountPercent) {
     };
 }
 
-module.exports = { task1, task2, task3, createProduct };
+
